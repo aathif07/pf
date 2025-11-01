@@ -1,0 +1,1 @@
+export { default as InfiniteHero } from "./ui/infinite-hero";
